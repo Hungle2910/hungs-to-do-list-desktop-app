@@ -1,0 +1,47 @@
+{
+    "name":  "hungs-to-do-list",
+    "version":  "1.0.0",
+    "description":  "A compact pixel-art desktop todo planner with Google Calendar sync.",
+    "author":  "Hung",
+    "main":  "main.js",
+    "scripts":  {
+                    "start":  "electron .",
+                    "update-data":  "node scripts/update-personal-data.js",
+                    "sync-google":  "node scripts/sync-google-calendar.js",
+                    "push-todos":  "node scripts/push-todos-calendar.js",
+                    "build":  "electron-builder --win --x64 --dir"
+                },
+    "build":  {
+                  "appId":  "com.hung.dailytasks",
+                  "productName":  "Hung\u0027s To Do List",
+                  "asar":  false,
+                  "files":  [
+                                "index.html",
+                                "styles.css",
+                                "script.js",
+                                "personal-data.js",
+                                "daily-data.json",
+                                "main.js",
+                                "preload.js",
+                                "scripts/**/*",
+                                "assets/**/*",
+                                "config/**/*"
+                            ],
+                  "directories":  {
+                                      "output":  "dist"
+                                  },
+                  "win":  {
+                              "target":  "portable",
+                              "icon":  "assets/app-icon.ico",
+                              "signAndEditExecutable":  false
+                          }
+              },
+    "devDependencies":  {
+                            "electron":  "^31.7.0",
+                            "electron-builder":  "^24.13.3"
+                        },
+    "dependencies":  {
+                         "@google-cloud/local-auth":  "^3.0.1",
+                         "googleapis":  "^173.0.0"
+                     }
+}

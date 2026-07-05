@@ -1,0 +1,6 @@
+node_modules/
+dist/
+npm-debug.log*
+.DS_Store
+config/google-calendar-credentials.json
+config/google-calendar-token.json

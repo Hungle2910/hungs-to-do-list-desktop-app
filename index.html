@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thu's Daily Summary</title>
+  <link rel="icon" type="image/png" href="assets/heart.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-sparkles" aria-hidden="true"></div>
+  <div class="bg-decors" aria-hidden="true"></div>
+  <main id="stage">
+    <header class="intro">
+      <h1>Thu's Daily Summary</h1>
+    </header>
+
+    <div class="printer-wrap">
+      <img src="assets/printer.png" alt="printer" class="printer" />
+      <div class="printer-text">print me</div>
+      <div class="heart"></div>
+    </div>
+    <div class="machine-actions">
+      <button id="editDayBtn" class="edit-day-btn" type="button">Tasks</button>
+      <button id="printBtn" class="print-btn" type="button">Print</button>
+    </div>
+
+    <article class="receipt" id="receipt">
+      <div class="receipt-tools">
+        <button id="receiptEditBtn" type="button" aria-label="Edit tasks">Edit</button>
+        <button id="receiptAddTodoBtn" type="button" aria-label="Add todo">+</button>
+      </div>
+      <span class="receipt-date" id="receiptDate"></span>
+      <h2 id="receiptTitle">My day</h2>
+      <hr />
+      <section class="receipt-section receipt-section-events">
+        <h3 id="eventsTitle">Events</h3>
+        <ul class="events" id="eventsList"></ul>
+      </section>
+      <hr />
+      <section class="receipt-section receipt-section-todos">
+        <h3 id="todosTitle">To do list</h3>
+        <ul class="todos" id="todosList"></ul>
+      </section>
+    </article>
+  </main>
+
+  <dialog id="editorDialog" class="editor-dialog">
+    <form id="editorForm" class="editor-panel" method="dialog">
+      <div class="editor-header">
+        <div>
+          <h2>Edit day</h2>
+          <p>Update your events and to-do list.</p>
+        </div>
+        <button class="icon-btn" id="closeEditorBtn" type="button" aria-label="Close">x</button>
+      </div>
+
+      <label class="field">
+        <span>App name</span>
+        <input id="appNameInput" name="appName" type="text" />
+      </label>
+
+      <section class="editor-section">
+        <div class="editor-section-title">
+          <h3>Events</h3>
+          <button id="addEventBtn" type="button">Add event</button>
+        </div>
+        <div id="eventEditorList" class="editor-list"></div>
+      </section>
+
+      <section class="editor-section">
+        <div class="editor-section-title">
+          <h3>To do list</h3>
+          <button id="addTodoBtn" type="button">Add todo</button>
+        </div>
+        <div id="todoEditorList" class="editor-list"></div>
+      </section>
+
+      <div class="editor-actions">
+        <span id="saveStatus" class="save-status"></span>
+        <button id="testNotificationBtn" type="button">Test popup</button>
+        <button id="cancelEditorBtn" type="button">Cancel</button>
+        <button class="primary-action" id="saveEditorBtn" type="submit">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="personal-data.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

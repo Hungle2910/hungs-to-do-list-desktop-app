@@ -1,0 +1,37 @@
+{
+  "appName": "Hung's To Do List",
+  "headingPrefix": "Hung's Daily ",
+  "receiptTitle": "Today's Tasks",
+  "rotatingWords": [
+    "Today",
+    "Goals",
+    "Notes"
+  ],
+  "events": [],
+  "todos": [
+    {
+      "type": "personal",
+      "label": "Plan today",
+      "date": "2026-06-03",
+      "reminderTime": "09:00"
+    },
+    {
+      "type": "work",
+      "label": "Ship one meaningful task",
+      "date": "2026-06-03",
+      "reminderTime": "14:00"
+    }
+  ],
+  "reminderSettings": {
+    "enabled": true,
+    "defaultTime": "09:00",
+    "notifyAtStartup": false,
+    "startupTitle": "Today's to-do list"
+  },
+  "calendarSettings": {
+    "autoSyncOnStartup": true,
+    "autoPushTodosToCalendar": true,
+    "todoCalendarId": "primary",
+    "todoDurationMinutes": 30
+  }
+}
