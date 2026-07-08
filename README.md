@@ -15,6 +15,46 @@
   <img alt="Windows" src="https://img.shields.io/badge/Windows-Shortcut_Ready-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
 </p>
 
+---
+
+## 🎯 Project Goals, Audience & Features / Mục tiêu, Đối tượng & Tính năng
+
+### 🇺🇸 English Version
+
+#### 1. Purpose & Goals
+**Hung's To Do List** is a playful, lightweight desktop todo application designed to make daily task planning engaging. It features a retro pixel-art printer UI and automates workflow synchronization with Google Calendar.
+
+#### 2. Key Problems Solved & Target Audience
+*   **For Individual Users (Focus & Automation):**
+    *   *Problem:* Clunky, overly complex todo apps that distract users and require manual calendar input.
+    *   *Solution:* A calculator-sized, distraction-free desktop interface that lets you plan today's tasks, "print" a virtual pixel-art receipt, receive automated daily reminder popups, and automatically sync todos as **Google Calendar** events.
+
+#### 3. Core Features
+*   **Pixel-Art Printer Interface:** Playful animated printing workflow to output daily receipts.
+*   **Google Calendar Sync:** Automatic read/write integration (adds, updates, or deletes corresponding Google Calendar events).
+*   **Windows Daily Reminders:** Automatically runs the app via a scheduled task at a customized time.
+*   **Local Persistent Storage:** Keeps data stored securely outside the build folder so app updates don't reset tasks.
+
+---
+
+### 🇻🇳 Bản tiếng Việt
+
+#### 1. Mục đích & Mục tiêu dự án
+**Hung's To Do List** là ứng dụng ghi chú công việc cá nhân (todo) gọn nhẹ chạy trên màn hình desktop, được thiết kế theo phong cách giao diện máy in pixel-art cổ điển giúp việc lập kế hoạch ngày trở nên thú vị và tự động đồng bộ lịch trình với Google Calendar.
+
+#### 2. Vấn đề giải quyết & Đối tượng hướng tới
+*   **Đối với Người dùng cá nhân (Tập trung & Tự động hóa):**
+    *   *Vấn đề:* Các ứng dụng quản lý công việc quá phức tạp, gây xao nhãng và phải mất công nhập lại lịch vào Google Calendar.
+    *   *Giải pháp:* Giao diện nhỏ gọn như một chiếc máy tính bỏ túi giúp điền nhanh nhiệm vụ ngày, "in" hóa đơn công việc ảo, tự động nhắc nhở qua cửa sổ pop-up hàng ngày và đồng bộ tức thì lên **Google Calendar**.
+
+#### 3. Các tính năng cốt lõi
+*   **Giao diện máy in Pixel-Art:** Hiệu ứng in hóa đơn nhiệm vụ sinh động, trực quan.
+*   **Đồng bộ hóa Google Calendar:** Tự động tạo, chỉnh sửa hoặc xóa sự kiện tương ứng trên lịch Google cá nhân.
+*   **Nhắc nhở hàng ngày trên Windows:** Hỗ trợ cài đặt script tự động khởi chạy app nhắc việc vào khung giờ cố định.
+*   **Lưu trữ bảo mật cục bộ:** Lưu trữ dữ liệu ngoài thư mục cài đặt giúp bảo vệ công việc của bạn khi cập nhật ứng dụng.
+
+---
+
 > Project ToDoList Apllication Do For Fun.
 
 Hung's To Do List is a compact desktop productivity app designed around a pixel-art printer interface and a focused daily planning workflow. It lets you add, edit, delete, print, and schedule tasks from a small desktop window while keeping those todos synced with Google Calendar.
